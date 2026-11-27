@@ -16,6 +16,6 @@ matrices, and visualizes them with publication-quality charts.
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/portfolio-analytics.git
+git clone https://github.com/naneko111/portfolio-analytics.git
 cd portfolio-analytics
 pip install -r requirements.txt
